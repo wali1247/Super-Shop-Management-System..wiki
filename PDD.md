@@ -47,9 +47,12 @@ Admin provides a uni!ue username and password for eachemployee through which he 
 
 3.All the members will coordinate staff, partners, and subcontractors via Slacks,trello and github
 6. Project Monitoring & Evaluation.
+
+
 1. One of the possible barriers for the project is lack of proper design and financial support.
 
 2 .By the proper management we can overcome this type of barriers.
+
 7. Budget & Funding plan.
 1. Actually the shopkeeper will provide financial support for the project . 
 2. Because we want to management their business in smart way.
