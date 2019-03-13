@@ -1,2 +1,5 @@
-#db design
-![img1](Resources/registration-form-01.png)
+# ERD diagram.
+![](https://github.com/wali1247/Super-Shop-Management-System./blob/master/Resources/image/erd.jpg)
+
+# DB design.
+![](https://github.com/wali1247/Super-Shop-Management-System./blob/master/Resources/image/nf.jpg)
