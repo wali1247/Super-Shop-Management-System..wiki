@@ -1,2 +1,2 @@
 #db design
-![img1](Resorces/registration-form-01.png)
+![img1](Resources/registration-form-01.png)
