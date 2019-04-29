@@ -1,6 +1,6 @@
 ### Date & Location: 
-22st april,2019 at 12:08 pm 
-Kamal Uddin Hall , 
+22st april,2019 at 12:08 pm\ 
+Kamal Uddin Hall,\
 Room no. 203
 
 ### Chair:
