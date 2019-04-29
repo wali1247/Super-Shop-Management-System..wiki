@@ -10,13 +10,12 @@ A F M Kamal Uddin Hall
 ### Attendance :
 All members are present.
 ### Scrum Master: 
-Raihan Jamil.
+Raihan Jamil
 ### Project Owner: 
-Wali Ashraf Khan.
-### Scrum member: 
-Nurul Islam.
+Wali Ashraf Khan
 ### Scrum member:
-Partha Dev Barman.
+Partha Dev Barman\
+Nurul Islam
 
 
 
